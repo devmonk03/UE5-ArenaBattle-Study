@@ -11,7 +11,7 @@ public class ArenaBattle : ModuleRules
 		// 경로를 찾기 쉽게 추가해준다.
 		PublicIncludePaths.AddRange(new string[] { "ArenaBattle" });
 	
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore" });
+		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput" });
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });
 
